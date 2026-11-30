@@ -1,0 +1,143 @@
+t:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #233044;
+  background: #f7f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.site-name {
+  color: #233044;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+nav a {
+  color: #4b5c77;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: #6347c7;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 5rem;
+}
+
+.intro {
+  padding: 3rem;
+  border: 1px solid #e8e8f2;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 1rem 3rem rgb(35 48 68 / 6%);
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: #6347c7;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  letter-spacing: -0.05em;
+}
+
+.lead {
+  max-width: 38rem;
+  margin-bottom: 1.75rem;
+  color: #59677d;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.8rem 1.1rem;
+  border-radius: 0.6rem;
+  background: #6347c7;
+  color: #fff;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #5036ad;
+}
+
+.about {
+  max-width: 38rem;
+  margin: 3rem auto 0;
+  color: #59677d;
+  line-height: 1.7;
+}
+
+.about h2 {
+  color: #233044;
+}
+
+footer {
+  padding: 1.5rem;
+  color: #778398;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 520px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  main {
+    padding-top: 2rem;
+  }
+
+  .intro {
+    padding: 2rem 1.5rem;
+  }
+}
